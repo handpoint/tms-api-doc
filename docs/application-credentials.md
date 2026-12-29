@@ -10,7 +10,7 @@ This guide is for partners whose systems or scripts call the TMS API with a user
 
 ## What changes
 
-Today your system signs in with `POST /ops/login` and a username and password. Handpoint will retire this method for integration accounts on **10 January 2027**.
+Today your system signs in with `POST /ops/login` and a username and password. Handpoint will retire this method for integration accounts on **11 January 2027**.
 
 Use application credentials instead. This is the OAuth 2.0 client credentials grant.
 
